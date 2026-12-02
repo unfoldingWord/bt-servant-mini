@@ -1,15 +1,15 @@
 {
-  "version": "0.13.1",
-  "versionCode": 31,
-  "notes_url": "https://github.com/unfoldingWord/bt-servant-mini/releases/tag/v0.13.1-alpha",
+  "version": "0.14.0",
+  "versionCode": 32,
+  "notes_url": "https://github.com/unfoldingWord/bt-servant-mini/releases/tag/v0.14.0-alpha",
   "full": {
-    "url": "https://github.com/unfoldingWord/bt-servant-mini/releases/download/v0.13.1-alpha/bt-servant-mini-0.13.1-alpha.apk",
-    "sha256": "fa585cb4f052271937d033204a8e00534d81d3a78b355c6d558406476804c0f7",
-    "bytes": 375073320
+    "url": "https://github.com/unfoldingWord/bt-servant-mini/releases/download/v0.14.0-alpha/bt-servant-mini-0.14.0-alpha.apk",
+    "sha256": "42546cd829b0a29635860e0bd958cdbe1bab3cf162a31bcc62c59384880025cf",
+    "bytes": 375132390
   },
   "lite": {
-    "url": "https://github.com/unfoldingWord/bt-servant-mini/releases/download/v0.13.1-alpha/bt-servant-mini-0.13.1-alpha-lite.apk",
-    "sha256": "06d0aa942dab712fc406f11dd94c405fcc75dc9e083db41f950540c5a543b2c9",
-    "bytes": 18335741
+    "url": "https://github.com/unfoldingWord/bt-servant-mini/releases/download/v0.14.0-alpha/bt-servant-mini-0.14.0-alpha-lite.apk",
+    "sha256": "f5479b5f3bbc80374024876dfa36663291c5d463525a082f197ac80663c1802e",
+    "bytes": 19242784
   }
 }
